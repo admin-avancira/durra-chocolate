@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shop — Durra Chocolate</title>
+<meta name="description" content="Browse all chocolate bars, desserts and gift boxes.">
+<link rel="icon" type="image/jpeg" href="assets/78a60dc5-e613-4c15-b3cb-6242f9b95cb5.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="announce">Free delivery on orders over LE 500 · Handcrafted fresh, every day</div>
+
+<header class="header">
+  <div class="wrap header__row">
+    <button class="burger icon-btn" aria-label="Menu">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+    </button>
+    <a class="brand" href="index.html">
+      <img class="brand__logo" src="assets/78a60dc5-e613-4c15-b3cb-6242f9b95cb5.jpg" alt="Durra's Chocolate logo">
+      <span class="brand__name">Durra<small>Chocolate</small></span>
+    </a>
+    <nav class="nav">
+      <a href="index.html">Home</a>
+      <a href="shop.html" class="active">Shop</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="actions">
+      <button class="icon-btn" aria-label="Search">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>
+      </button>
+      <button class="icon-btn" data-cart-open aria-label="Cart">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><path d="M3 6h18M16 10a4 4 0 0 1-8 0"/></svg>
+        <span class="cart-count">0</span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<section class="page-hero">
+  <div class="wrap">
+    <div class="breadcrumb"><a href="index.html">Home</a> / Shop</div>
+    <h1>The Collection</h1>
+    <p>Every bar, box and bite we make — crafted by hand.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="filters">
+      <button data-filter="all" class="active">All</button>
+      <button data-filter="Chocolate">Chocolate bars</button>
+      <button data-filter="Sweets">Desserts & gifts</button>
+    </div>
+    <div class="grid" id="shop-grid"></div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__grid">
+      <div class="footer__brand">
+        <a class="brand" href="index.html">
+          <img class="brand__logo" src="assets/78a60dc5-e613-4c15-b3cb-6242f9b95cb5.jpg" alt="Durra's Chocolate logo">
+          <span class="brand__name" style="color:#fff">Durra<small>Chocolate</small></span>
+        </a>
+        <p>Handcrafted, small-batch chocolate & desserts. Made fresh, delivered with care.</p>
+      </div>
+      <div><h4>Shop</h4><a href="shop.html">All products</a><a href="shop.html">Chocolate bars</a><a href="shop.html">Desserts</a><a href="shop.html">Gift boxes</a></div>
+      <div><h4>Company</h4><a href="about.html">About us</a><a href="contact.html">Contact</a><a href="#">Store locations</a><a href="#">Careers</a></div>
+      <div><h4>Help</h4><a href="#">Shipping & delivery</a><a href="#">Returns</a><a href="#">Privacy policy</a><a href="#">Terms of service</a></div>
+    </div>
+    <div class="footer__bottom">
+      <span>© <span data-year>2026</span> Durra's Chocolate. All rights reserved.</span>
+      <span>The Chocolate You Deserve 🍫</span>
+    </div>
+  </div>
+</footer>
+
+<div class="overlay" data-cart-close></div>
+<aside class="drawer" aria-label="Shopping cart">
+  <div class="drawer__head">
+    <h3>Your cart</h3>
+    <button class="icon-btn" data-cart-close aria-label="Close">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 6l12 12M18 6 6 18"/></svg>
+    </button>
+  </div>
+  <div class="drawer__items"></div>
+  <div class="drawer__foot">
+    <div class="drawer__total"><span>Subtotal</span><span data-cart-total>LE 0.00</span></div>
+    <button class="btn btn--gold btn--block" data-checkout>Checkout</button>
+  </div>
+</aside>
+
+<script src="js/products.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
